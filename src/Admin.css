@@ -1,0 +1,163 @@
+.admin-page {
+  min-height: 100vh;
+  background: #101010;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.admin-header {
+  background: #080808;
+  padding: 22px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #a71927;
+}
+
+.admin-header h1 {
+  font-size: 23px;
+  letter-spacing: 3px;
+}
+
+.admin-header h1 span {
+  color: #df2635;
+}
+
+.admin-header button,
+.admin-form button {
+  background: #b51e2c;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.admin-content {
+  max-width: 900px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+.admin-content h2 {
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.admin-form {
+  background: #1b1818;
+  border: 1px solid #39282a;
+  padding: 25px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 40px;
+}
+
+.admin-form h3 {
+  margin-bottom: 8px;
+}
+
+.admin-form input,
+.admin-form select,
+.admin-product-info input {
+  background: #292424;
+  border: 1px solid #493638;
+  color: white;
+  padding: 13px;
+  border-radius: 4px;
+  width: 100%;
+  outline: none;
+}
+
+.admin-form input:focus,
+.admin-form select:focus {
+  border-color: #df2635;
+}
+
+.admin-form button {
+  font-size: 15px;
+  font-weight: bold;
+  padding: 15px;
+}
+
+.product-title {
+  margin-bottom: 18px;
+}
+
+.admin-product {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #1b1818;
+  border: 1px solid #39282a;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+}
+
+.admin-product img {
+  width: 85px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.admin-product-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.admin-product-info small {
+  color: #c47a80;
+}
+
+.admin-product-info input {
+  max-width: 130px;
+  padding: 8px;
+}
+
+.delete-button {
+  background: #8d1722;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+@media (max-width: 550px) {
+  .admin-header {
+    padding: 18px 14px;
+  }
+
+  .admin-header h1 {
+    font-size: 17px;
+  }
+
+  .admin-content {
+    padding: 25px 12px;
+  }
+
+  .admin-product {
+    gap: 9px;
+  }
+
+  .admin-product img {
+    width: 65px;
+    height: 65px;
+  }
+}
+.admin-header h1 {
+  color: #ffffff !important;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.admin-header h1 span {
+  color: #e63946 !important;
+}
